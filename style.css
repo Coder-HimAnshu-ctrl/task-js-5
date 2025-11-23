@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(90, 90, 90);
+}
+body .card {
+  width: 25vw;
+  height: 75vh;
+  border-radius: 12px;
+  background-color: rgb(230, 230, 230);
+  position: relative;
+}
+body .card .storiyan {
+  position: absolute;
+  white-space: nowrap;
+  overflow-x: auto;
+  padding: 0px 4px;
+  width: 100%;
+  height: 20%;
+  top: 2%;
+  left: 0%;
+  z-index: 1;
+}
+body .card .storiyan .story {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: pink;
+  border: 3px solid rgb(255, 101, 127);
+  overflow: hidden;
+}
+body .card .storiyan .story .img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  border-radius: 50%;
+}
+body .storiyan::-webkit-scrollbar {
+  display: none;
+}
+body .full-screen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  border-radius: 12px;
+}/*# sourceMappingURL=style.css.map */
